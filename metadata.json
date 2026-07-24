@@ -1,0 +1,6 @@
+{
+  "name": "Password Generator",
+  "description": "Modern secure password generator and account vault with customizable options, strength estimation, and account management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
